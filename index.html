@@ -11,15 +11,12 @@
 </head>
 <body>
 
-    <!-- Фоновые эффекты атмосферы (дым и виньетка) -->
     <div class="ambient-bg"></div>
     <div class="smoke-layer"></div>
     <div class="scanlines"></div>
 
-    <!-- Главный кинематографичный контейнер (по композиции референса) -->
     <main class="terminal-wrapper">
         
-        <!-- Верхняя панель статуса и навигации -->
         <header class="top-bar">
             <div class="brand-emblem">
                 <div class="bw-icon">BW</div>
@@ -37,29 +34,25 @@
                 <button class="nav-btn" data-tab="archive">04 // ФОТОАРХИВ</button>
             </nav>
 
-            <!-- Кнопка бургер-меню для мобильных -->
             <button class="burger-btn" id="burgerBtn" aria-label="Меню">
                 <span></span>
                 <span></span>
             </button>
         </header>
 
-        <!-- Слой с бойцом слева (выходит за границы карточки как в референсе) -->
         <div class="hero-character-layer" id="heroLayer">
             <div class="hero-backlight"></div>
-            <изображение src="изображение/hero.png" alt="Оперативник Чёрного Дозора Маркус Вэнс" class="hero-изображение">
+            <img src="изображение/hero.png" alt="Оперативник Чёрного Дозора Маркус Вэнс" class="hero-img">
         </div>
 
-        <!-- Слой с вертолётом UH-60 Black Hawk справа внизу -->
         <div class="heli-bg-layer" id="heliLayer">
-            <изображение src="изображение/heli.png" alt="UH-60 Black Hawk" class="heli-изображение">
+            <img src="изображение/heli.png" alt="UH-60 Black Hawk" class="heli-img">
             <div class="heli-glow"></div>
         </div>
 
-        <!-- Контентная область справа / динамические вкладки -->
         <div class="content-viewport">
 
-            <!-- ВКЛАДКА 0: ГЛАВНЫЙ ЭКРАН (ОБЗОР) -->
+            <!-- ВКЛАДКА 0: ОБЗОР -->
             <section class="tab-panel active" id="tab-overview">
                 <div class="hero-info-block">
                     <div class="meta-row">
@@ -92,7 +85,7 @@
                 </div>
             </section>
 
-            <!-- ВКЛАДКА 1: ДОСЬЕ (ОТ ТРЕТЬЕГО ЛИЦА / АНАЛИТИЧЕСКИЙ ОТЧЁТ) -->
+            <!-- ВКЛАДКА 1: ДОСЬЕ -->
             <section class="tab-panel" id="tab-dossier">
                 <div class="panel-header">
                     <span class="section-code">АРХИВНАЯ ЗАПИСЬ № BW-7741-MV</span>
@@ -187,9 +180,7 @@
                         </div>
                     </div>
 
-                    <div class="weapon-details-box" id="weaponDetails">
-                        <!-- Заполняется через JS -->
-                    </div>
+                    <div class="weapon-details-box" id="weaponDetails"></div>
                 </div>
             </section>
 
@@ -274,7 +265,6 @@
         </div>
     </main>
 
-    <!-- Модальное окно для просмотра фото на весь экран -->
     <div class="lightbox" id="lightbox">
         <div class="lightbox-content">
             <button class="lightbox-close" id="lightboxClose">✕ ЗАКРЫТЬ</button>
