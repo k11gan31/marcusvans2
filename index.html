@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BLACKWATCH // ДОСЬЕ: МАРКУС ВЭНС</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Roboto+Condensed:wght@400;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Фоновые эффекты атмосферы (дым и виньетка) -->
+    <div class="ambient-bg"></div>
+    <div class="smoke-layer"></div>
+    <div class="scanlines"></div>
+
+    <!-- Главный кинематографичный контейнер (по композиции референса) -->
+    <main class="terminal-wrapper">
+        
+        <!-- Верхняя панель статуса и навигации -->
+        <header class="top-bar">
+            <div class="brand-emblem">
+                <div class="bw-icon">BW</div>
+                <div class="bw-text">
+                    <span class="bw-title">BLACKWATCH</span>
+                    <span class="bw-sub">TF GRIFFIN // GENTEK CLEARANCE: OMEGA</span>
+                </div>
+            </div>
+
+            <nav class="main-nav" id="mainNav">
+                <button class="nav-btn active" data-tab="overview">ОБЗОР</button>
+                <button class="nav-btn" data-tab="dossier">01 // ДОСЬЕ</button>
+                <button class="nav-btn" data-tab="arsenal">02 // ВООРУЖЕНИЕ</button>
+                <button class="nav-btn" data-tab="medical">03 // МЕДКАРТА</button>
+                <button class="nav-btn" data-tab="archive">04 // ФОТОАРХИВ</button>
+            </nav>
+
+            <!-- Кнопка бургер-меню для мобильных -->
+            <button class="burger-btn" id="burgerBtn" aria-label="Меню">
+                <span></span>
+                <span></span>
+            </button>
+        </header>
+
+        <!-- Слой с бойцом слева (выходит за границы карточки как в референсе) -->
+        <div class="hero-character-layer" id="heroLayer">
+            <div class="hero-backlight"></div>
+            <img src="img/hero.png" alt="Оперативник Чёрного Дозора Маркус Вэнс" class="hero-img">
+        </div>
+
+        <!-- Слой с вертолётом UH-60 Black Hawk справа внизу -->
+        <div class="heli-bg-layer" id="heliLayer">
+            <img src="img/heli.png" alt="UH-60 Black Hawk" class="heli-img">
+            <div class="heli-glow"></div>
+        </div>
+
+        <!-- Контентная область справа / динамические вкладки -->
+        <div class="content-viewport">
+
+            <!-- ВКЛАДКА 0: ГЛАВНЫЙ ЭКРАН (ОБЗОР) -->
+            <section class="tab-panel active" id="tab-overview">
+                <div class="hero-info-block">
+                    <div class="meta-row">
+                        <span class="meta-tag">ОПЕРАТИВНИК ОГНЕВОГО ЗВЕНА</span>
+                        <span class="meta-badge">СТАТУС: <strong>АКТИВЕН</strong></span>
+                    </div>
+
+                    <h1 class="main-title">MARCUS VANCE</h1>
+
+                    <p class="hero-lead">
+                        Ветеран 75-го полка рейнджеров и 1-го SFOD-D («Дельта»). Приписан к Оперативной группе «Грифон» на 10-й день карантина Манхэттена (уровень заражения: 68%). Специализация: штурм плотной застройки, огневое подавление, перехват «Цели Зевс».
+                    </p>
+
+                    <div class="action-buttons">
+                        <button class="btn-primary" data-jump="dossier">ОТКРЫТЬ ДОСЬЕ</button>
+                        <div class="btn-divider"></div>
+                        <button class="btn-secondary" data-jump="arsenal">АРСЕНАЛ</button>
+                    </div>
+
+                    <div class="quick-telemetry">
+                        <div class="tele-item">
+                            <span class="tele-label">ВЫСЛУГА В СПЕЦПОДРАЗДЕЛЕНИЯХ</span>
+                            <span class="tele-val">12+ ЛЕТ (ИРАК / АФГАНИСТАН)</span>
+                        </div>
+                        <div class="tele-item">
+                            <span class="tele-label">ОСНОВНОЙ КОМПЛЕКС</span>
+                            <span class="tele-val">M4 CARBINE + M203 (40 ММ)</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ВКЛАДКА 1: ДОСЬЕ (ОТ ТРЕТЬЕГО ЛИЦА / АНАЛИТИЧЕСКИЙ ОТЧЁТ) -->
+            <section class="tab-panel" id="tab-dossier">
+                <div class="panel-header">
+                    <span class="section-code">АРХИВНАЯ ЗАПИСЬ № BW-7741-MV</span>
+                    <h2>ЛИЧНОЕ ДЕЛО ОПЕРАТИВНИКА</h2>
+                </div>
+
+                <div class="dossier-scroll custom-scroll">
+                    <div class="dossier-grid-meta">
+                        <div><span>СУБЪЕКТ:</span> Вэнс, Маркус</div>
+                        <div><span>ПОДРАЗДЕЛЕНИЕ:</span> Чёрный Дозор / ОТГ «Грифон»</div>
+                        <div><span>ДОПУСК:</span> Резерв особого режима (GENTEK)</div>
+                        <div><span>КОМАНДНЫЕ ПОЛНОМОЧИЯ:</span> Отсутствуют (линейный боец)</div>
+                    </div>
+
+                    <article class="dossier-entry">
+                        <h3>01 // РАННИЕ ГОДЫ И ФОРМИРОВАНИЕ ПРОФИЛЯ (КОНЕЦ 1970-Х — 1980-Е)</h3>
+                        <p>
+                            Субъект родился и вырос в семье рабочих в небольшом промышленно-портовом городе США. Согласно данным первичной проверки, воспитание строилось на принципах прикладного труда, круговой поруки и личной ответственности за данное слово. В социальной среде Маркус Вэнс не проявлял лидерских амбиций и не стремился к доминированию над сверстниками, однако стабильно занимал позицию поддержки для более уязвимых членов коллектива.
+                        </p>
+                        <p>
+                            С подросткового возраста демонстрировал выраженную склонность к работе с техникой и высокую автономность. По окончании школы выбор военной службы был продиктован не карьерными устремлениями, а потребностью в чёткой иерархии задач и слаженной работе в малом коллективе без административной конкуренции.
+                        </p>
+                    </article>
+
+                    <article class="dossier-entry">
+                        <h3>02 // СЛУЖБА В СИЛАХ СПЕЦИАЛЬНЫХ ОПЕРАЦИЙ США (12+ ЛЕТ)</h3>
+                        <p>
+                            Вэнс успешно прошёл квалификационный отбор в 75-й полк рейнджеров, а позднее — в 1-й оперативный отряд специального назначения Сухопутных войск США (1-й SFOD-D / «Дельта»). Общий стаж участия в боевых командировках превышает двенадцать лет, включая ротации в Ираке и Афганистане.
+                        </p>
+                        <p>
+                            Ключевая специализация субъекта — ведение боя в плотной городской застройке (CQB), тактическая разведка, штурм укреплённых строений и удержание секторов. Вэнс сознательно отказывался от продвижения на командные должности, сохраняя максимальную эффективность в роли линейного бойца огневого звена. Психологический профиль подтверждает способность сохранять когнитивную ясность при резком разрушении первоначального плана операции.
+                        </p>
+
+                        <div class="incident-box">
+                            <div class="incident-title">ЗАФИКСИРОВАННЫЙ ЭПИЗОД А // 75-Й ПОЛК РЕЙНДЖЕРОВ</div>
+                            <p>
+                                В ходе ночного рейда по блокированию узлового объекта противник открыл плотный стрелковый и гранатомётный огонь. Вэнс в одиночку удерживал правый сектор входа в проулок, подавляя огневые точки из штурмовой винтовки с подствольным гранатомётом и используя дымовые завесы. После ранения напарника обеспечил прикрытие его эвакуации и удерживал рубеж до подхода резервной группы.
+                            </p>
+                        </div>
+
+                        <div class="incident-box">
+                            <div class="incident-title">ЗАФИКСИРОВАННЫЙ ЭПИЗОД Б // 1-Й SFOD-D («ДЕЛЬТА»)</div>
+                            <p>
+                                При скрытном выдвижении на штурм двухэтажного здания в городской черте группа попала в засаду с подрывом СВУ на подходе. Несмотря на полученную контузию и множественные мелкие осколочные ранения, субъект сохранил боеспособность, скоординировал плотность огня звена по окнам второго этажа, выстрелами из подствольного гранатомёта отсёк подход подкреплений со стороны двора и обеспечил организованный отход подразделения в точку эвакуации.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="dossier-entry">
+                        <h3>03 // ВСПЫШКА «ЧЁРНОГО СВЕТА» И ВЕРБОВКА В «ЧЁРНЫЙ ДОЗОР» (2008)</h3>
+                        <p>
+                            В 2008 году, после несанкционированной утечки патогена «Чёрный Свет» из закрытых лабораторий корпорации GENTEK, Манхэттен был переведён в режим жёсткой изоляции. Вэнс был задействован в мероприятиях на раннем этапе кризиса, где на практике зафиксировал неэффективность стандартной общевойсковой тактики против мутировавших носителей вируса.
+                        </p>
+                        <p>
+                            На основании анализа рапортов о выживании субъекта в зоне первичного хаоса и его послужного списка офицер-куратор «Чёрного Дозора» (под общим командованием генерала Питера Рэнделла и капитана Роберта Кросса) инициировал перевод Вэнса в закрытый резерв подразделения под подписку о неразглашении сведений о проектах GENTEK.
+                        </p>
+                        <p>
+                            <strong>Текущее назначение (10-й день карантина, 68% заражения населения):</strong> Вэнс включён в состав Оперативной группы «Грифон» для участия в операциях по локализации и перехвату объекта «Цель Зевс».
+                        </p>
+                        <div class="curator-note">
+                            <span>ПРИМЕЧАНИЕ КУРАТОРА:</span> Субъект демонстрирует абсолютную исполнительность в бою, однако не проявляет идеологической враждебности к гражданскому населению. При наличии тактической возможности оказывает содействие в выводе мирных жителей из красных зон, что периодически создаёт трения с директивами зачистки. Рекомендован к использованию исключительно в составе звена под непосредственным контролем командира группы.
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- ВКЛАДКА 2: ВООРУЖЕНИЕ -->
+            <section class="tab-panel" id="tab-arsenal">
+                <div class="panel-header">
+                    <span class="section-code">СКЛАДСКАЯ ВЕДОМОСТЬ // ОТГ «ГРИФОН»</span>
+                    <h2>ТАБЕЛЬНОЕ ВООРУЖЕНИЕ И ЭКИПИРОВКА</h2>
+                </div>
+
+                <div class="arsenal-layout">
+                    <div class="weapon-list">
+                        <div class="weapon-card active" data-weapon="m4">
+                            <div class="w-tag">ОСНОВНОЙ КОМПЛЕКС</div>
+                            <h4>M4A1 CARBINE + M203</h4>
+                            <p>5.56×45 мм NATO // Подствольный гранатомёт 40 мм</p>
+                        </div>
+
+                        <div class="weapon-card" data-weapon="sidearm">
+                            <div class="w-tag">ВТОРИЧНОЕ ОРУЖИЕ</div>
+                            <h4>BERETTA M9A1 / SIG P226</h4>
+                            <p>9×19 мм Parabellum // Резерв ближнего боя</p>
+                        </div>
+
+                        <div class="weapon-card" data-weapon="gear">
+                            <div class="w-tag">СРЕДСТВА ЗАЩИТЫ БИОУГРОЗ</div>
+                            <h4>КОМПЛЕКТ «BLACKWATCH CBRN»</h4>
+                            <p>Закрытый контур дыхания + бронежилет IV класса</p>
+                        </div>
+                    </div>
+
+                    <div class="weapon-details-box" id="weaponDetails">
+                        <!-- Заполняется через JS -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- ВКЛАДКА 3: МЕДКАРТА -->
+            <section class="tab-panel" id="tab-medical">
+                <div class="panel-header">
+                    <span class="section-code">GENTEK BIO-MEDICAL DIVISION // SCAN #09-B</span>
+                    <h2>МЕДИЦИНСКАЯ КАРТА И БИО-МОНИТОРИНГ</h2>
+                </div>
+
+                <div class="med-grid custom-scroll">
+                    <div class="med-status-banner">
+                        <div class="pulse-dot"></div>
+                        <div>
+                            <strong>БИОЛОГИЧЕСКИЙ СТАТУС: ЧИСТ (НЕГАТИВЕН К ШТАММУ DX-1118)</strong>
+                            <span>Обязательный скрининг крови перед каждым выходом в Красную зону.</span>
+                        </div>
+                    </div>
+
+                    <div class="med-cards">
+                        <div class="med-card">
+                            <h4>ФИЗИОЛОГИЧЕСКИЕ ПОКАЗАТЕЛИ</h4>
+                            <ul>
+                                <li><span>Группа крови / Резус:</span> <strong>O (I) Rh+</strong></li>
+                                <li><span>Выносливость / Нагрузки:</span> <strong>Высокая (норма ССО)</strong></li>
+                                <li><span>Реакция на адреналин:</span> <strong>Стабильная, без тремора</strong></li>
+                            </ul>
+                        </div>
+
+                        <div class="med-card">
+                            <h4>АНАМНЕЗ РАНЕНИЙ (1-Й SFOD-D)</h4>
+                            <ul>
+                                <li><span>Травма №1:</span> <strong>Закрытая ЧМТ / контузия (подрыв СВУ)</strong> — полная реабилитация, остаточных нарушений координации не выявлено.</li>
+                                <li><span>Травма №2:</span> <strong>Множественные слепые осколочные поражения мягких тканей</strong> (левое плечо, предплечье) — извлечены, рубцевание в норме.</li>
+                            </ul>
+                        </div>
+
+                        <div class="med-card full-width">
+                            <h4>ПСИХОЛОГИЧЕСКОЕ ЗАКЛЮЧЕНИЕ (ОТДЕЛ КАДРОВ BLACKWATCH)</h4>
+                            <p>
+                                Посттравматического стрессового расстройства (ПТСР) в деструктивной форме не зафиксировано. Характерна эмоциональная сдержанность, низкая внушаемость и высокая устойчивость к панике при контакте с мутировавшими биологическими объектами. Повышенная эмпатия к гражданским лицам требует периодического инструктажа перед операциями в жилых кварталах.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ВКЛАДКА 4: ФОТОАРХИВ -->
+            <section class="tab-panel" id="tab-archive">
+                <div class="panel-header">
+                    <span class="section-code">МАТЕРИАЛЫ НАРУЖНОГО НАБЛЮДЕНИЯ И НАГРУДНЫХ КАМЕР</span>
+                    <h2>ПРИКРЕПЛЁННЫЕ ФОТОГРАФИИ СО СЛУЖБЫ</h2>
+                </div>
+
+                <div class="gallery-grid">
+                    <figure class="photo-item" data-full="img/photo1.jpg" data-caption="АРХИВ JSOC // Выдвижение штурмовой группы на борту UH-60 над городской застройкой. Ближний Восток.">
+                        <img src="img/photo1.jpg" alt="Вылет группы">
+                        <figcaption>
+                            <span class="file-id">FILE_01.RAW</span>
+                            <p>Выдвижение группы (Ближний Восток)</p>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="photo-item" data-full="img/photo2.jpg" data-caption="АРХИВ 1-Й SFOD-D // Сумеречный выход разведывательно-штурмового звена на рубеж блокирования.">
+                        <img src="img/photo2.jpg" alt="Сумеречный выход">
+                        <figcaption>
+                            <span class="file-id">FILE_02.RAW</span>
+                            <p>Выход на рубеж // Спецоперация</p>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="photo-item" data-full="img/photo3.jpg" data-caption="АРХИВ ССО // Дневной рейд в горно-скалистой местности. Вэнс — в составе группы прикрытия.">
+                        <img src="img/photo3.jpg" alt="Дневной рейд">
+                        <figcaption>
+                            <span class="file-id">FILE_03.RAW</span>
+                            <p>Рейд в горном секторе</p>
+                        </figcaption>
+                    </figure>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Модальное окно для просмотра фото на весь экран -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <button class="lightbox-close" id="lightboxClose">✕ ЗАКРЫТЬ</button>
+            <img src="" alt="Архивный снимок" id="lightboxImg">
+            <div class="lightbox-caption" id="lightboxCaption"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
